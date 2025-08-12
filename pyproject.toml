@@ -1,0 +1,57 @@
+[project]
+name = "workspace"
+version = "1"
+description = ""
+authors = [
+    {name = "jjjj jjjjj",email = "46319252-pinkbotfly2@users.noreply.replit.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy (>=2,<3.0.0)",
+    "scikit-learn (>=1.7.1,<2.0.0)",
+    "scikit-image (>=0.25.2,<0.26.0)",
+    "pillow (>=11.3.0,<12.0.0)",
+    "tensorflow (>=2.19.0,<3.0.0)",
+    "keras (>=3.11.2,<4.0.0)",
+    "pynput (>=1.8.1,<2.0.0)",
+    "h5py (>=3.14.0,<4.0.0)",
+    "scipy (>=1.16.1,<2.0.0)",
+    "flask (>=3.1.1,<4.0.0)",
+    "imageio (>=2.37.0,<3.0.0)",
+    "opencv-python (>=4,<5.0.0.0)",
+    "speechrecognition (>=3.14.3,<4.0.0)",
+    "pyttsx3 (>=2.99,<3.0)",
+    "pyaudio (>=0.2.14,<0.3.0)",
+    "requests (>=2.32.4,<3.0.0)",
+    "aicsimageio (>=4.14.0,<5.0.0)",
+    "psycopg2 (>=2.9.10,<3.0.0)"
+    ]
+
+[tool.poetry]
+
+
+[tool.poetry.group.dev.dependencies]
+numpy = "^2"
+scikit-learn = "^1.7.1"
+scikit-image = "^0.25.2"
+pillow = "^11.3.0"
+tensorflow = "^2.19.0"
+keras = "^3.11.2"
+pynput = "^1.8.1"
+h5py = "^3.14.0"
+scipy = "^1.16.1"
+flask = "^3.1.1"
+imageio = "^2.37.0"
+opencv-python = "^4"
+speechrecognition = "^3.14.3"
+pyttsx3 = "^2.99"
+pyaudio = "^0.2.14"
+requests = "^2.32.4"
+aicsimageio = "^4.14.0"
+psycopg2 = "^2.9.10"
+lxml = "^4.9.3"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
